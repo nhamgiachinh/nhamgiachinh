@@ -16,3 +16,4 @@ Tôi quan tâm đến việc chuẩn hóa biểu mẫu, giảm thao tác lặp l
 ## Tôi dùng GitHub để làm gì?
 
 Tôi dùng GitHub để lưu các mẫu biểu, hướng dẫn và công cụ nhỏ phục vụ công việc. Khi chia sẻ ví dụ, tôi ưu tiên dữ liệu mẫu để người khác có thể thử và điều chỉnh theo nhu cầu.
+Lịch sử chỉnh sửa trên GitHub giúp tôi đối chiếu các phiên bản của cùng một biểu mẫu.
